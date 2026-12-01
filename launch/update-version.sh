@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Script to update/create version reference projects
-# Usage: ./update-version.sh [version] (default: 2.45)
+# Usage: ./update-version.sh [version] (default: 2.46)
 
 set -e
 
@@ -21,7 +21,7 @@ sed_replace() {
     rm -f "$tmp"
 }
 
-VERSION=${1:-2.45}
+VERSION=${1:-2.46}
 MAJOR_VERSION=$(echo "$VERSION" | cut -d. -f1)
 MINOR_VERSION=$(echo "$VERSION" | cut -d. -f2)
 PREV_MINOR_VERSION=$((MINOR_VERSION - 1))
