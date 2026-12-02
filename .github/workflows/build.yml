@@ -18,7 +18,7 @@ jobs:
           distribution: 'temurin'
           java-version: 21
       - name: Build
-        run: scripts/greetings-gradle-J21-2.45.sh
+        run: scripts/greetings-gradle-J21-2.46.sh
   build_Maven_J21:
     runs-on: ubuntu-latest
     steps:
@@ -29,7 +29,7 @@ jobs:
           distribution: 'temurin'
           java-version: 21
       - name: Build
-        run: scripts/greetings-maven-J21-2.45.sh 
+        run: scripts/greetings-maven-J21-2.46.sh
   build_tycho_J21:
     runs-on: ubuntu-latest
     steps:
@@ -44,7 +44,7 @@ jobs:
         with:
           maven-version: 3.9.16
       - name: Build
-        run: xvfb-run scripts/greetings-tycho-J21-2.45.sh
+        run: xvfb-run scripts/greetings-tycho-J21-2.46.sh
   build_tycho_J25_tycho_505:
     runs-on: ubuntu-latest
     steps:
@@ -61,7 +61,7 @@ jobs:
       - name: Build
         env:
           EXTRA_ARGS : "-Dtycho-version=5.0.5-SNAPSHOT -Ptycho_snapshots"
-        run: xvfb-run scripts/greetings-tycho-J25-2.45.sh
+        run: xvfb-run scripts/greetings-tycho-J25-2.46.sh
   build_tycho_J25_tycho_600:
     runs-on: ubuntu-latest
     steps:
@@ -78,7 +78,7 @@ jobs:
       - name: Build
         env:
           EXTRA_ARGS : "-Dtycho-version=6.0.0-SNAPSHOT -Ptycho_snapshots"
-        run: xvfb-run scripts/greetings-tycho-J25-2.45.sh
+        run: xvfb-run scripts/greetings-tycho-J25-2.46.sh
   build_Gradle_J25:
     runs-on: ubuntu-latest
     steps:
@@ -89,7 +89,7 @@ jobs:
           distribution: 'temurin'
           java-version: 25
       - name: Build
-        run: scripts/greetings-gradle-J25-2.45.sh
+        run: scripts/greetings-gradle-J25-2.46.sh
   build_Maven_J25:
     runs-on: ubuntu-latest
     steps:
@@ -100,7 +100,7 @@ jobs:
           distribution: 'temurin'
           java-version: 25
       - name: Build
-        run: scripts/greetings-maven-J25-2.45.sh
+        run: scripts/greetings-maven-J25-2.46.sh
   build_tycho_J25:
     runs-on: ubuntu-latest
     steps:
@@ -115,7 +115,7 @@ jobs:
         with:
           maven-version: 3.9.16
       - name: Build
-        run: xvfb-run scripts/greetings-tycho-J25-2.45.sh
+        run: xvfb-run scripts/greetings-tycho-J25-2.46.sh
   build_domain_J25:
     runs-on: ubuntu-latest
     steps:
@@ -130,7 +130,7 @@ jobs:
         with:
           maven-version: 3.9.16
       - name: Build
-        run: xvfb-run scripts/domainmodel-2.45.sh
+        run: xvfb-run scripts/domainmodel-2.46.sh
   build_domain_J25_tycho_505:
     runs-on: ubuntu-latest
     steps:
@@ -147,7 +147,7 @@ jobs:
       - name: Build
         env:
           EXTRA_ARGS : "-Dtycho-version=5.0.5-SNAPSHOT -Ptycho_snapshots"
-        run: xvfb-run scripts/domainmodel-2.45.sh
+        run: xvfb-run scripts/domainmodel-2.46.sh
   build_domain_J25_tycho_600:
     runs-on: ubuntu-latest
     steps:
@@ -164,4 +164,4 @@ jobs:
       - name: Build
         env:
           EXTRA_ARGS : "-Dtycho-version=6.0.0-SNAPSHOT -Ptycho_snapshots"
-        run: xvfb-run scripts/domainmodel-2.45.sh
+        run: xvfb-run scripts/domainmodel-2.46.sh
