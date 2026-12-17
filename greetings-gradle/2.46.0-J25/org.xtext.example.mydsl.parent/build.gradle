@@ -1,7 +1,7 @@
 buildscript {
 	repositories {
-		mavenCentral()
 		gradlePluginPortal()
+		mavenCentral()
 	}
 	dependencies {
 		classpath 'org.xtext:xtext-gradle-plugin:5.0.0'
@@ -11,10 +11,10 @@ buildscript {
 subprojects {
 	ext.xtextVersion = '2.46.0-SNAPSHOT'
 	repositories {
-		mavenCentral()
 		maven {
 			url = 'https://central.sonatype.com/repository/maven-snapshots'
 		}
+		mavenCentral()
 	}
 
 	apply plugin: 'java-library'

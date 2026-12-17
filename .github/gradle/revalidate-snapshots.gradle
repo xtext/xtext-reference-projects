@@ -1,0 +1,8 @@
+// Gradle caches changing modules (including SNAPSHOTs) for 24h by default.
+// CI restores Gradle's cache between runs, so always revalidate snapshot
+// metadata instead of reusing a possibly stale snapshot cached on a prior run.
+allprojects {
+	configurations.all {
+		resolutionStrategy.cacheChangingModulesFor 0, 'seconds'
+	}
+}
