@@ -17,6 +17,11 @@ jobs:
         with:
           distribution: 'temurin'
           java-version: 21
+          cache: 'gradle'
+      - name: Configure Gradle CI settings
+        run: |
+          mkdir -p ~/.gradle/init.d
+          cp .github/gradle/revalidate-snapshots.gradle ~/.gradle/init.d/
       - name: Build
         run: scripts/greetings-gradle-J21-2.46.sh
   build_Maven_J21:
@@ -88,6 +93,11 @@ jobs:
         with:
           distribution: 'temurin'
           java-version: 25
+          cache: 'gradle'
+      - name: Configure Gradle CI settings
+        run: |
+          mkdir -p ~/.gradle/init.d
+          cp .github/gradle/revalidate-snapshots.gradle ~/.gradle/init.d/
       - name: Build
         run: scripts/greetings-gradle-J25-2.46.sh
   build_Maven_J25:
